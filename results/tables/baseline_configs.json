@@ -1,0 +1,146 @@
+{
+  "raw_sha256": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+  "selection_metric": "validation RMSE",
+  "purge_minutes": 75,
+  "random_state": 0,
+  "features": [
+    "Global_active_power_lag_0",
+    "Global_active_power_lag_1",
+    "Global_active_power_lag_5",
+    "Global_active_power_lag_15",
+    "Global_active_power_lag_30",
+    "Global_active_power_lag_59",
+    "Voltage_lag_0",
+    "Voltage_lag_15",
+    "Global_intensity_lag_0",
+    "Global_intensity_lag_15",
+    "Sub_metering_1_lag_0",
+    "Sub_metering_1_lag_15",
+    "Sub_metering_2_lag_0",
+    "Sub_metering_2_lag_15",
+    "Sub_metering_3_lag_0",
+    "Sub_metering_3_lag_15",
+    "Global_active_power_mean_15",
+    "Global_active_power_std_15",
+    "Global_active_power_mean_60",
+    "Global_active_power_std_60",
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week",
+    "is_weekend"
+  ],
+  "row_counts": {
+    "train": 1431414,
+    "validation": 303943,
+    "validation_excluded_no_t_minus_1440": 2774,
+    "test": 303891,
+    "test_excluded_no_t_minus_1440": 2767
+  },
+  "environment": {
+    "python": "3.12.15",
+    "scikit_learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "logical_cpus": 8
+  },
+  "models": {
+    "persistence": {
+      "selected": {},
+      "train_seconds": 0.0,
+      "trials": []
+    },
+    "seasonal_persistence": {
+      "selected": {},
+      "train_seconds": 0.0,
+      "trials": []
+    },
+    "ridge": {
+      "selected": {
+        "alpha": 0.01
+      },
+      "train_seconds": 3.0190808998886496,
+      "trials": [
+        {
+          "alpha": 0.01,
+          "mae_kw": 0.38779483959567657,
+          "rmse_kw": 0.6799171912318522,
+          "train_seconds": 0.9081727999728173
+        },
+        {
+          "alpha": 0.1,
+          "mae_kw": 0.3877949011682401,
+          "rmse_kw": 0.679917257514523,
+          "train_seconds": 0.6670880999881774
+        },
+        {
+          "alpha": 1.0,
+          "mae_kw": 0.3877955163290802,
+          "rmse_kw": 0.6799179200688763,
+          "train_seconds": 0.6915194999892265
+        },
+        {
+          "alpha": 10.0,
+          "mae_kw": 0.3878016384085473,
+          "rmse_kw": 0.6799245183598887,
+          "train_seconds": 0.6740956001449376
+        },
+        {
+          "alpha": 100.0,
+          "mae_kw": 0.38785914870982285,
+          "rmse_kw": 0.6799877823995539,
+          "train_seconds": 0.6798560000024736
+        },
+        {
+          "alpha": 1000.0,
+          "mae_kw": 0.38822320002054833,
+          "rmse_kw": 0.6804121496315785,
+          "train_seconds": 0.6605709998402745
+        }
+      ]
+    },
+    "hist_gradient_boosting": {
+      "selected": {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 63,
+        "max_iter": 300
+      },
+      "train_seconds": 24.349772500107065,
+      "trials": [
+        {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 31,
+          "max_iter": 100,
+          "mae_kw": 0.35128414046811984,
+          "rmse_kw": 0.6137894599790374,
+          "train_seconds": 9.664169300114736
+        },
+        {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 31,
+          "max_iter": 300,
+          "mae_kw": 0.3485311709285542,
+          "rmse_kw": 0.6101440302142952,
+          "train_seconds": 18.36645569978282
+        },
+        {
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 63,
+          "max_iter": 300,
+          "mae_kw": 0.34788850480867495,
+          "rmse_kw": 0.6092343773828451,
+          "train_seconds": 24.349772500107065
+        },
+        {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 63,
+          "max_iter": 200,
+          "mae_kw": 0.3489032953730283,
+          "rmse_kw": 0.6102047707266437,
+          "train_seconds": 16.64636699995026
+        }
+      ]
+    }
+  }
+}
