@@ -158,14 +158,14 @@ def explore(input_path, figures, docs, tables):
         ax.set(title=f"{name} mean active power", ylabel="kW")
     save(fig, figures, "consumption_over_time.png")
 
-    profile = power.groupby([power.index.dayofweek, power.index.hour]).mean().unstack()
+    profile = power.groupby([power.index.day_of_week, power.index.hour]).mean().unstack()
     fig, ax = plt.subplots(figsize=(12, 4))
     image = ax.imshow(profile, aspect="auto")
     ax.set(title="Mean active power by weekday and hour", xlabel="hour", xticks=range(24))
     ax.set_yticks(range(7), DAYS)
     fig.colorbar(image, ax=ax, label="kW")
     save(fig, figures, "weekday_hour_profile.png")
-    weekday = power.groupby(power.index.dayofweek).mean()
+    weekday = power.groupby(power.index.day_of_week).mean()
     weekday.index = pd.Index(DAYS, name="weekday")
 
     # Missing data

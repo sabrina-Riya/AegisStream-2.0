@@ -71,7 +71,7 @@ def build_features(df):
     out["hour"] = index.hour
     out["hour_sin"] = np.sin(angle)
     out["hour_cos"] = np.cos(angle)
-    out["day_of_week"] = index.dayofweek  # Monday = 0
-    out["is_weekend"] = (index.dayofweek >= 5).astype("int8")
+    out["day_of_week"] = index.day_of_week  # Monday = 0
+    out["is_weekend"] = (index.day_of_week >= 5).astype("int8")
     out.index.name = schema.TIMESTAMP_COLUMN
     return out
