@@ -76,12 +76,15 @@ class ReplayEngine:
             self.sleep(remaining - 0.002 if remaining > 0.003 else 0)
 
     def run(self, observations, predict_from=None, predict_until=None, rate=None,
-            stall_at=None, stall_seconds=0.0, collect=False):
+            stall_at=None, stall_seconds=0.0, collect=False,
+            on_observation=None, on_resolved=None):
         """Process a sized iterable of observations.
 
         predict_from / predict_until: minutes (inclusive) for which to predict.
         rate: arrival rate in rows per second; None processes as fast as possible.
         stall_at: row number before which processing pauses for stall_seconds.
+        on_observation(minute, values) is called for every row. on_resolved(origin,
+        target, predicted, actual) is called only once the target row has arrived.
         Backlog is the number of rows that have arrived and are still waiting.
         """
         if stall_at is not None and rate is None:
@@ -124,6 +127,10 @@ class ReplayEngine:
                 result.squared_error += error * error
                 if collect:
                     result.records.append((item.origin, item.value, float(actual)))
+                if on_resolved is not None:
+                    on_resolved(item.origin, item.target, item.value, float(actual))
+            if on_observation is not None:
+                on_observation(minute, observation.values)
 
             wanted = ((predict_from is None or minute >= predict_from)
                       and (predict_until is None or minute <= predict_until))
