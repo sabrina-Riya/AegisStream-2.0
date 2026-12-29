@@ -1,0 +1,4 @@
+timestamp,drift_type,monitor,signal,value,threshold,reason
+2010-08-02 02:52:00,error_drift,page_hinkley,abs_error,0.13776040284737176,,page_hinkley detected a change (either direction) in mean absolute error
+2010-08-31 20:32:00,error_drift,page_hinkley,abs_error,0.6472162944327574,,page_hinkley detected a change (either direction) in mean absolute error
+2010-11-04 21:00:00,error_drift,rolling_mae,abs_error,0.7781826712385467,0.7734785395613827,MAE over 1440 min of resolved predictions is above the training-period threshold

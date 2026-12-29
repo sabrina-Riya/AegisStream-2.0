@@ -1,0 +1,91 @@
+research_questions:
+  RQ1: How do changing input patterns affect prediction performance?
+  RQ2: Does monitoring prediction errors help identify model degradation?
+  RQ3: Does adaptive model routing improve performance compared with a fixed model?
+  RQ4: What is the trade-off between prediction coverage, accuracy and computational
+    cost?
+experiments:
+  E1:
+    label: FastNet without monitoring
+    model: fast
+    input_monitor: false
+    error_monitor: false
+    uncertainty: false
+  E2:
+    label: RobustNet without monitoring
+    model: robust
+    input_monitor: false
+    error_monitor: false
+    uncertainty: false
+  E3:
+    label: FastNet with dual monitoring
+    model: fast
+    input_monitor: true
+    error_monitor: true
+    uncertainty: false
+  E4:
+    label: Adaptive routing
+    model: router
+    input_monitor: true
+    error_monitor: true
+    uncertainty: false
+  E5:
+    label: Adaptive routing with ACI
+    model: router
+    input_monitor: true
+    error_monitor: true
+    uncertainty: true
+ablations:
+  full_system:
+    model: router
+    input_monitor: true
+    error_monitor: true
+    uncertainty: true
+  without_input_monitor:
+    model: router
+    input_monitor: false
+    error_monitor: true
+    uncertainty: true
+  without_error_monitor:
+    model: router
+    input_monitor: true
+    error_monitor: false
+    uncertainty: true
+  without_routing:
+    model: fast
+    input_monitor: true
+    error_monitor: true
+    uncertainty: true
+  without_uncertainty:
+    model: router
+    input_monitor: true
+    error_monitor: true
+    uncertainty: false
+conformal:
+  alpha: 0.1
+  gamma: 0.005
+disturbances:
+  seed: 0
+  onset_fraction: 0.5
+  detection_window_minutes: 10080
+  run_experiments:
+  - E1
+  - E2
+  - E5
+  scenarios:
+    missing_values:
+      kind: missing
+      fraction: 0.02
+      block_minutes: 5
+    sensor_noise:
+      kind: noise
+      std_fraction: 0.1
+    step_shift:
+      kind: step
+      offset_kw: 1.0
+    gradual_drift:
+      kind: drift
+      offset_kw: 1.0
+      ramp_days: 30
+detector_benchmark:
+  seeds: 20

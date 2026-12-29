@@ -1,0 +1,27 @@
+alerts:
+  cooldown_minutes: 1440
+input_monitor:
+  window_minutes: 1440
+  stride_minutes: 60
+  min_coverage: 0.9
+  z_threshold: 3.0
+  ks_quantile: 0.99
+  reference_samples: 20000
+error_monitor:
+  window_minutes: 1440
+  stride_minutes: 60
+  min_coverage: 0.5
+  mae_quantile: 0.99
+  detector_block: 60
+# Detectors fed by the error monitor. Options: page_hinkley, adwin_style.
+error_detectors: [page_hinkley]
+page_hinkley:
+  delta: 0.1
+  threshold: 50.0
+  min_samples: 30
+adwin_style:
+  delta: 0.002
+  block: 10
+  max_blocks: 500
+  min_blocks: 3
+  clip: 5.0

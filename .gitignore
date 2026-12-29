@@ -9,3 +9,6 @@ data/raw/*
 
 results/predictions/
 results/models/
+
+results/partial/
+docs/partial/

@@ -1,0 +1,29 @@
+timestamp,drift_type,monitor,signal,value,threshold,reason
+2010-04-25 00:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.37791111111111114,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-05-02 14:00:00,input_drift,input_monitor,Sub_metering_2:mean_z,3.191807138061498,3.0,Sub_metering_2 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-05-17 17:00:00,input_drift,input_monitor,Sub_metering_3:ks,0.4553222222222222,0.42740000000000006,Sub_metering_3 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-05-17 18:00:00,input_drift,input_monitor,Sub_metering_3:mean_z,3.187903371981072,3.0,Sub_metering_3 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-05-30 12:00:00,input_drift,input_monitor,Sub_metering_1:ks,0.1912611111111111,0.18402283317890425,Sub_metering_1 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-06-05 18:00:00,input_drift,input_monitor,Sub_metering_1:ks,0.21973333333333334,0.18402283317890425,Sub_metering_1 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-06-05 19:00:00,input_drift,input_monitor,Sub_metering_1:mean_z,3.1724179076918664,3.0,Sub_metering_1 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-06-06 00:00:00,input_drift,input_monitor,Sub_metering_1:std_z,3.060338725195199,3.0,Sub_metering_1 std_z over the last 1440 min differs from training; this does not show the model is worse
+2010-06-24 03:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.3716611111111111,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-07-22 13:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.3973555555555556,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-08-02 02:52:00,error_drift,page_hinkley,abs_error,0.13776040284737176,,page_hinkley detected a change (either direction) in mean absolute error
+2010-08-31 20:32:00,error_drift,page_hinkley,abs_error,0.6472162944327574,,page_hinkley detected a change (either direction) in mean absolute error
+2010-09-12 10:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.3751333333333334,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-09-13 12:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.37374444444444443,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-10-03 12:00:00,input_drift,input_monitor,Sub_metering_1:mean_z,3.3486874158252236,3.0,Sub_metering_1 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-10-03 15:00:00,input_drift,input_monitor,Sub_metering_1:ks,0.19334444444444443,0.18402283317890425,Sub_metering_1 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-10-09 08:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.3716611111111111,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-10-11 11:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.3647166666666667,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-10-18 15:00:00,input_drift,input_monitor,Sub_metering_2:mean_z,3.1380500012822274,3.0,Sub_metering_2 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-10-18 17:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.36888333333333334,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-10-24 15:00:00,input_drift,input_monitor,Sub_metering_2:ks,0.36402222222222225,0.3639458333333322,Sub_metering_2 ks over the last 1440 min differs from training; this does not show the model is worse
+2010-10-24 16:00:00,input_drift,input_monitor,Sub_metering_2:mean_z,3.4311912904502724,3.0,Sub_metering_2 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-11-02 06:00:00,input_drift,input_monitor,Voltage:mean_z,3.046373971965385,3.0,Voltage mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-11-04 13:00:00,input_drift,input_monitor,Sub_metering_2:mean_z,3.48335485284637,3.0,Sub_metering_2 mean_z over the last 1440 min differs from training; this does not show the model is worse
+2010-11-04 14:00:00,input_drift,input_monitor,Sub_metering_2:std_z,3.1934182366931263,3.0,Sub_metering_2 std_z over the last 1440 min differs from training; this does not show the model is worse
+2010-11-04 21:00:00,error_drift,rolling_mae,abs_error,0.7781826712385467,0.7734785395613827,MAE over 1440 min of resolved predictions is above the training-period threshold
+2010-11-04 21:00:00,input_drift,input_monitor,Voltage:std_z,3.197862612132482,3.0,Voltage std_z over the last 1440 min differs from training; this does not show the model is worse
+2010-11-07 20:00:00,input_drift,input_monitor,Voltage:std_z,3.1343905035322157,3.0,Voltage std_z over the last 1440 min differs from training; this does not show the model is worse

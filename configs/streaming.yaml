@@ -1,0 +1,8 @@
+# precomputed: batch predictions replayed in time order (fast, same ordering).
+# live: one model call per row (much slower). Timing always uses live calls.
+inference: precomputed
+threads: 1
+max_queue_depth: 15
+benchmark_rows: 5000
+paced_rate_rows_per_s: 100
+stall_seconds: 1.0

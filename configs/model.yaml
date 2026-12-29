@@ -1,0 +1,8 @@
+# Selected on validation in Steps 14-16. Not tuned by the experiment runner.
+fast_net:
+  alpha: 0.01
+robust_net:
+  learning_rate: 0.05
+  max_leaf_nodes: 63
+  max_iter: 300
+  random_state: 0

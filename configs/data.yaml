@@ -1,0 +1,10 @@
+dataset_path: data/raw/household_power_consumption.txt
+# Hash of the file used during development. A different file stops the run.
+expected_sha256: "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7"
+# horizon and window are fixed in the feature code; a different value is rejected.
+horizon_minutes: 15
+window_minutes: 60
+train_fraction: 0.70
+validation_fraction: 0.15
+test_fraction: 0.15
+purge_minutes: 75

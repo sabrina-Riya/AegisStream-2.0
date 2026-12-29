@@ -1,0 +1,15 @@
+data,scenario,detector,runs,false_alarms_per_run,missed_changes,median_delay_steps,mean_ms_per_step,p95_ms_per_step
+synthetic_signal,stationary,page_hinkley,20,0.0,,,0.0009387656929902733,0.0012998934835195541
+synthetic_signal,stationary,adwin_style,20,0.0,,,0.0092863639156955,0.07939990609884262
+synthetic_signal,sudden_shift,page_hinkley,20,0.0,0.0,45.5,0.0007660477383372684,0.000800006091594696
+synthetic_signal,sudden_shift,adwin_style,20,0.0,0.0,119.0,0.5557814169345269,0.10859989561140537
+synthetic_signal,small_shift,page_hinkley,20,0.0,0.0,228.0,0.0015785659663379193,0.001400010660290718
+synthetic_signal,small_shift,adwin_style,20,0.0,0.0,769.0,0.010611751823065181,0.0771998893469572
+synthetic_signal,gradual_shift,page_hinkley,20,0.0,0.0,350.5,0.0007868759760943552,0.0008998904377222061
+synthetic_signal,gradual_shift,adwin_style,20,0.0,0.0,589.0,0.007882615068228915,0.06680004298686981
+synthetic_signal,variance_only,page_hinkley,20,0.0,1.0,620.0,0.0008208555867895484,0.001100124791264534
+synthetic_signal,variance_only,adwin_style,20,0.0,20.0,,0.008990729543923711,0.07880013436079025
+synthetic_signal,correlated_stationary,page_hinkley,20,29.45,,,0.0007675392960663884,0.00100000761449337
+synthetic_signal,correlated_stationary,adwin_style,20,0.15,,,0.00826266417085814,0.0754999928176403
+synthetic_signal,correlated_sudden_shift,page_hinkley,20,15.15,0.0,47.5,0.0007847518446700027,0.00090012326836586
+synthetic_signal,correlated_sudden_shift,adwin_style,20,0.0,0.0,194.0,0.008240726976267373,0.06940006278455257

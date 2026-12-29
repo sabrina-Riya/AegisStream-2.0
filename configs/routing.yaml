@@ -1,0 +1,8 @@
+probe_window: 240
+min_resolved_samples: 120
+min_mae_improvement: 0.02
+switch_back_margin: 0.005
+# null: use the median daily FastNet MAE of the training period.
+switch_back_mae_threshold: null
+cooldown_minutes: 720
+error_alert_lookback_minutes: 60
